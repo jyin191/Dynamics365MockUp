@@ -7,9 +7,9 @@
     <authors>Jack Y</authors>
     <owners>Jack Y</owners>
     <license type="expression">MIT</license>
-    <projectUrl>https://github.com/jyin191/XrmMockup</projectUrl>
+    <projectUrl>https://github.com/jyin191/Dynamics365MockUp</projectUrl>
     <icon>icon.png</icon>
-    <iconUrl>https://raw.githubusercontent.com/jyin191/XrmMockup/main/icon.png</iconUrl>
+    <iconUrl>https://raw.githubusercontent.com/jyin191/Dynamics365MockUp/main/icon.png</iconUrl>
     <readme>README.md</readme>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <summary>Design clickable Dynamics 365 model-driven app mockups (forms, views, dashboards) without creating any tables or columns.</summary>
