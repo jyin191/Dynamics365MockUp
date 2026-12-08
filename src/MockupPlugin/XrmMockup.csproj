@@ -6,7 +6,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <RootNamespace>XrmMockup</RootNamespace>
     <AssemblyName>XrmMockup</AssemblyName>
-    <Version>1.2026.12.1</Version>
+    <Version>1.2026.12.2</Version>
     <Authors>Jack Y</Authors>
     <Product>Dynamics 365 Mockup</Product>
     <Copyright>Copyright (c) 2026 Jack Y</Copyright>
