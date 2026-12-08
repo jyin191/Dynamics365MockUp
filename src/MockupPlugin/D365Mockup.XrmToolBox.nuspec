@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>D365Mockup.XrmToolBox</id>
+    <version>$version$</version>
+    <title>Dynamics 365 Mockup</title>
+    <authors>Jack Y</authors>
+    <owners>Jack Y</owners>
+    <license type="expression">MIT</license>
+    <projectUrl>https://github.com/jyin191/XrmMockup</projectUrl>
+    <icon>icon.png</icon>
+    <iconUrl>https://raw.githubusercontent.com/jyin191/XrmMockup/main/icon.png</iconUrl>
+    <readme>README.md</readme>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Design clickable Dynamics 365 model-driven app mockups (forms, views, dashboards) without creating any tables or columns.</summary>
+    <description>Design Dynamics 365 model-driven app mockups without creating anything in Dataverse. Edit forms, views, dashboards, the site map, ribbons, business process flows and themes visually or as JSON. Import existing tables from the connected environment or sketch new ones, then export PNG screenshots or a design document (Word, HTML, Markdown).</description>
+    <releaseNotes>First public release: visual form, view and dashboard editor; multiple tables; editable form, list and dashboard ribbons; site map areas and navigation; BPF, header, related tab, subgrids and timeline; theme presets, app logo and table icons; import from Dataverse with form picker; PNG and design document export.</releaseNotes>
+    <copyright>Copyright (c) 2026 Jack Y</copyright>
+    <tags>XrmToolBox Plugins Dynamics365 Dataverse Mockup Wireframe Prototype Forms Design</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="XrmToolBox" version="1.2025.10.74" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="bin\$configuration$\net48\XrmMockup.dll" target="lib\net48\Plugins" />
+    <file src="bin\$configuration$\net48\XrmMockup\**\*" target="lib\net48\Plugins\XrmMockup" />
+    <file src="..\..\icon.png" target="" />
+    <file src="..\..\README.md" target="" />
+  </files>
+</package>

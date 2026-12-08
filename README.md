@@ -1,0 +1,40 @@
+# Dynamics 365 Mockup for XrmToolBox
+
+Design Dynamics 365 model-driven app mockups without creating any tables or columns in Dataverse.
+
+![Icon](icon.png)
+
+## Features
+
+- **Forms**: tabs, sections, fields (text, choice, two options, lookup, date and more), header fields, business process flow, a Related tab, subgrids and a timeline. Click to edit, or drag and drop to rearrange.
+- **Views and dashboards**: configure columns and sample rows, open a record from a view, and build chart and list dashboards.
+- **App shell**: app name, site map areas and navigation, editable ribbons on forms, lists and dashboards, theme presets, an app logo and table icons.
+- **Tables**: sketch new tables (mockup only) or import existing ones, including a chosen form, views and the BPF, from the connected environment.
+- **Export**: PNG screenshots and a design document (Word, HTML or Markdown). Everything is stored as one JSON file you can save, reopen and edit directly.
+
+## Install
+
+In XrmToolBox, open **Tool Library**, search for **Dynamics 365 Mockup** and install it. The tool works without a connection; a connection is only needed to import tables.
+
+Requires the Microsoft Edge WebView2 Runtime, which is preinstalled on Windows 10 and 11.
+
+## Build from source
+
+Prerequisites: Node.js 18 or later and the .NET SDK.
+
+```powershell
+cd src\web
+npm install
+npm run build
+cd ..\MockupPlugin
+dotnet pack -c Release   # writes artifacts\D365Mockup.XrmToolBox.<version>.nupkg
+```
+
+- `src/web` contains the React and Fluent UI app.
+- `src/MockupPlugin` contains the XrmToolBox plugin that hosts the app in WebView2.
+
+The NuGet package version comes from `<Version>` in `XrmMockup.csproj`, so bump it before each release.
+
+## License
+
+[MIT](LICENSE)
