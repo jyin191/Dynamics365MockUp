@@ -35,6 +35,21 @@ dotnet pack -c Release   # writes artifacts\D365Mockup.XrmToolBox.<version>.nupk
 
 The NuGet package version comes from `<Version>` in `XrmMockup.csproj`, so bump it before each release.
 
+## Power Platform ToolBox
+
+The same web app also runs in [Power Platform ToolBox](https://www.powerplatformtoolbox.com) as the npm package `@jyin191/d365-mockup`. It is versioned independently of the NuGet package, using `version` in `pptb/package.json`.
+
+```powershell
+cd pptb
+npm install
+npm run build      # builds src/web into pptb/dist
+cd dist
+npx pptb-validate
+npm publish --access public
+```
+
+`src/web/src/host/pptb.ts` adapts the app to the Power Platform ToolBox APIs, and `src/web/src/host/importer.ts` reads table metadata through the Dataverse Web API.
+
 ## License
 
 [MIT](LICENSE)

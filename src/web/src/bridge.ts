@@ -1,4 +1,5 @@
-// Typed messages exchanged with the XrmToolBox host through WebView2.
+// Typed messages exchanged with the host (XrmToolBox via WebView2, or Power Platform ToolBox).
+import { createPptbHost, hasPptb } from "./host/pptb";
 export type HostToWeb =
   | { type: "hello"; connection: string | null; userName?: string | null }
   | { type: "pong"; payload: string }
@@ -33,14 +34,23 @@ interface WebViewApi {
 
 const webview = (window as unknown as { chrome?: { webview?: WebViewApi } }).chrome?.webview;
 
-export const isHosted = !!webview;
+// Power Platform ToolBox: the host runs in the page itself, so messages are routed in-process.
+const pptb = !webview && hasPptb() ? createPptbHost((m) => listeners.forEach((l) => l(m))) : null;
+const listeners = new Set<Listener>();
+
+export const isHosted = !!webview || !!pptb;
 
 export function send(msg: WebToHost) {
   if (webview) webview.postMessage(msg);
+  else if (pptb) void pptb(msg);
   else console.info("[bridge:dev] ->host", msg);
 }
 
 export function listen(listener: Listener) {
+  if (pptb) {
+    listeners.add(listener);
+    return () => { listeners.delete(listener); };
+  }
   if (!webview) return () => {};
   const handler = (e: MessageEvent) => listener(e.data as HostToWeb);
   webview.addEventListener("message", handler);

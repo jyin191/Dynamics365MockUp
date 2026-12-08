@@ -1,0 +1,26 @@
+{
+  "name": "@jyin191/d365-mockup",
+  "version": "1.0.0",
+  "displayName": "Dynamics 365 Mockup",
+  "description": "Design Dynamics 365 forms, views, dashboards and business process flows as realistic mockups, without creating any tables or columns. Import from an environment, then export screenshots and design documents.",
+  "main": "index.html",
+  "icon": "icons/tool.svg",
+  "license": "MIT",
+  "contributors": [
+    { "name": "Jack Y", "url": "https://github.com/jyin191" }
+  ],
+  "keywords": ["dynamics365", "dataverse", "mockup", "design", "wireframe"],
+  "configurations": {
+    "repository": "https://github.com/jyin191/Dynamics365MockUp",
+    "website": "https://github.com/jyin191/Dynamics365MockUp",
+    "readmeUrl": "https://raw.githubusercontent.com/jyin191/Dynamics365MockUp/main/pptb/README.md"
+  },
+  "devDependencies": {
+    "@pptb/types": "^1.2.8"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "validate": "pptb-validate --skip-url-checks",
+    "validate:full": "pptb-validate"
+  }
+}
