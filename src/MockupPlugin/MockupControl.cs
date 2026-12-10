@@ -27,8 +27,16 @@ namespace XrmMockup
         private async System.Threading.Tasks.Task InitWebAsync()
         {
             var pluginDir = Path.Combine(Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location), "XrmMockup");
-            Microsoft.Web.WebView2.Core.CoreWebView2Environment.SetLoaderDllFolderPath(
-                Path.Combine(pluginDir, "native", Environment.Is64BitProcess ? "x64" : "x86"));
+            try
+            {
+                Microsoft.Web.WebView2.Core.CoreWebView2Environment.SetLoaderDllFolderPath(
+                    Path.Combine(pluginDir, "native", Environment.Is64BitProcess ? "x64" : "x86"));
+            }
+            catch (InvalidOperationException)
+            {
+                // The host or another plugin already used WebView2 in this process,
+                // so the loader path is fixed; continue with the loader already in use.
+            }
 
             // Per-plugin user data folder; the default location may not be writable.
             var userData = Path.Combine(Path.GetTempPath(), "XrmMockup.WebView2");

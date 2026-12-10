@@ -14,7 +14,7 @@
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <summary>Design clickable Dynamics 365 model-driven app mockups (forms, views, dashboards) without creating any tables or columns.</summary>
     <description>Design Dynamics 365 model-driven app mockups without creating anything in Dataverse. Edit forms, views, dashboards, the site map, ribbons, business process flows and themes visually or as JSON. Import existing tables from the connected environment or sketch new ones, then export PNG screenshots or a design document (Word, HTML, Markdown).</description>
-    <releaseNotes>First public release: visual form, view and dashboard editor; multiple tables; editable form, list and dashboard ribbons; site map areas and navigation; BPF, header, related tab, subgrids and timeline; theme presets, app logo and table icons; import from Dataverse with form picker; PNG and design document export.</releaseNotes>
+    <releaseNotes>Fixed a WebView2 initialization error when another tool had already loaded WebView2. First public release: visual form, view and dashboard editor; multiple tables; editable form, list and dashboard ribbons; site map areas and navigation; BPF, header, related tab, subgrids and timeline; theme presets, app logo and table icons; import from Dataverse with form picker; PNG and design document export.</releaseNotes>
     <copyright>Copyright (c) 2026 Jack Y</copyright>
     <tags>XrmToolBox Plugins Dynamics365 Dataverse Mockup Wireframe Prototype Forms Design</tags>
     <dependencies>

@@ -2,6 +2,8 @@
 
 Design Dynamics 365 model-driven app screens as realistic mockups, without creating any tables or columns first.
 
+![Dynamics 365 Mockup editor in the dark theme](https://raw.githubusercontent.com/jyin191/Dynamics365MockUp/main/pptb/screenshots/editor-dark.png)
+
 ## Features
 
 - Forms with tabs, sections, header fields, subgrids, timeline and business process flow
@@ -18,7 +20,19 @@ Design Dynamics 365 model-driven app screens as realistic mockups, without creat
 2. Edit fields, views, ribbons and theme in the editor.
 3. Export screenshots or a design document, or save the mockup file.
 
+## Connection
+
+The tool works without a connection. Only **Import from the environment** needs one. It reads read-only metadata: the table definition and columns, one main form, the views and the business process flow. Nothing is written to the environment.
+
+## Theme
+
+The editor follows the Power Platform ToolBox light or dark theme and updates when you change it. The mockup preview keeps the Dynamics 365 look.
+
 The same tool is also available for XrmToolBox as the NuGet package `D365Mockup.XrmToolBox`.
+
+## AI Assistance
+
+Much of this tool's code was written with AI coding assistants (GitHub Copilot). The author reviews, tests and is responsible for the result.
 
 ## Source and issues
 
