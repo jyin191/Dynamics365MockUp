@@ -14,7 +14,7 @@ It is designed for solution architects, functional consultants, business analyst
 - **Tables**: sketch new tables (mockup only) or import existing ones, including a chosen form, views and the BPF, from the connected environment.
 - **Export**: PNG screenshots and a design document (Word, HTML or Markdown). Everything is stored as one JSON file you can save, reopen and edit directly.
 
-<img width="1562" height="894" alt="image" src="https://github.com/user-attachments/assets/294e1040-79cd-4a4c-865b-5b0b69d52f54" />
+![Dynamics 365 Mockup editor](https://raw.githubusercontent.com/jyin191/Dynamics365MockUp/main/pptb/screenshots/editor-dark.png)
 
 
 
