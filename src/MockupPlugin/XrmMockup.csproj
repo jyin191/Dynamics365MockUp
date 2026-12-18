@@ -6,7 +6,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <RootNamespace>XrmMockup</RootNamespace>
     <AssemblyName>XrmMockup</AssemblyName>
-    <Version>1.2026.12.4</Version>
+    <Version>1.2026.12.5</Version>
     <Authors>Jack Y</Authors>
     <Product>Dynamics 365 Mockup</Product>
     <Copyright>Copyright (c) 2026 Jack Y</Copyright>
@@ -31,12 +31,6 @@
   </ItemGroup>
   <Target Name="CopyWebAssets" AfterTargets="Build" Condition="Exists('$(WebDist)')">
     <Copy SourceFiles="@(WebAssets)" DestinationFiles="@(WebAssets->'$(OutDir)XrmMockup\web\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true" />
-  </Target>
-
-  <!-- Native loader must not sit beside the plugin DLL: XrmToolBox loads every DLL there as a .NET assembly. -->
-  <Target Name="CopyNativeLoader" AfterTargets="Build">
-    <Copy SourceFiles="$(OutDir)runtimes\win-x64\native\WebView2Loader.dll" DestinationFiles="$(OutDir)XrmMockup\native\x64\WebView2Loader.dll" SkipUnchangedFiles="true" />
-    <Copy SourceFiles="$(OutDir)runtimes\win-x86\native\WebView2Loader.dll" DestinationFiles="$(OutDir)XrmMockup\native\x86\WebView2Loader.dll" SkipUnchangedFiles="true" />
   </Target>
 
 </Project>
