@@ -12,9 +12,9 @@
     <iconUrl>https://raw.githubusercontent.com/jyin191/Dynamics365MockUp/main/icon.png</iconUrl>
     <readme>README.md</readme>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <summary>Design clickable Dynamics 365 model-driven app mockups (forms, views, dashboards) without creating any tables or columns.</summary>
-    <description>Design Dynamics 365 model-driven app mockups without creating anything in Dataverse. Edit forms, views, dashboards, the site map, ribbons, business process flows and themes visually or as JSON. Import existing tables from the connected environment or sketch new ones, then export PNG screenshots or a design document (Word, HTML, Markdown).</description>
-    <releaseNotes>Fixed WebView2 initialization by using the loader already provided and managed by XrmToolBox. Visual form, view and dashboard editor; multiple tables; editable ribbons; site map areas and navigation; BPF, header, related tab, subgrids and timeline; theme presets, app logo and table icons; Dataverse import; PNG and design document export.</releaseNotes>
+    <summary>Design Dynamics 365 model-driven app mockups and wireframes before committing to a solution.</summary>
+    <description>Build and demonstrate realistic Dynamics 365 forms, views, dashboards, navigation, ribbons and business process flows without creating or changing tables, columns, apps or solutions in Dataverse. Designed for solution architects, functional consultants, business analysts, makers, product owners, UX designers and delivery teams to validate requirements, explore alternatives, gather feedback and communicate a proposed design before implementation. Import existing metadata when a connection is available, then export screenshots or design documents.</description>
+    <releaseNotes>Updated marketplace description to emphasize mockups and wireframes before committing to a solution, with clearer use cases and audience guidance. Fixed WebView2 initialization by using the loader managed by XrmToolBox.</releaseNotes>
     <copyright>Copyright (c) 2026 Jack Y</copyright>
     <tags>XrmToolBox Plugins Dynamics365 Dataverse Mockup Wireframe Prototype Forms Design</tags>
     <dependencies>

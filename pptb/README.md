@@ -1,6 +1,8 @@
 # Dynamics 365 Mockup
 
-Design Dynamics 365 model-driven app screens as realistic mockups, without creating any tables or columns first.
+Design Dynamics 365 model-driven app **mockups and wireframes before committing to a solution**. Build and demonstrate realistic forms, views, dashboards, navigation, ribbons and business process flows without creating or changing tables, columns, apps or solutions in Dataverse.
+
+It is designed for solution architects, functional consultants, business analysts, makers, product owners, UX designers and delivery teams to validate requirements, explore alternatives, gather feedback and communicate a proposed design before implementation.
 
 ![Dynamics 365 Mockup editor in the dark theme](https://raw.githubusercontent.com/jyin191/Dynamics365MockUp/main/pptb/screenshots/editor-dark.png)
 
