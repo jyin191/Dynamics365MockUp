@@ -1,5 +1,9 @@
 # Dynamics 365 Mockup for XrmToolBox
 
+> **Design the app before you build it.** Sketch realistic Dynamics 365 forms, views, dashboards, ribbons and business process flows — and show them to stakeholders — without creating a single table or column in Dataverse.
+
+**Install:** Power Platform ToolBox — search **Dynamics 365 Mockup** ([`@jyin191/d365-mockup`](https://www.npmjs.com/package/@jyin191/d365-mockup) on npm). XrmToolBox Tool Library listing is pending approval; the NuGet package is [`D365Mockup.XrmToolBox`](https://www.nuget.org/packages/D365Mockup.XrmToolBox). Works offline; a connection is only needed to import existing tables.
+
 Design Dynamics 365 model-driven app **mockups and wireframes before committing to a solution**. Build and demonstrate realistic forms, views, dashboards, navigation, ribbons and business process flows without creating or changing tables, columns, apps or solutions in Dataverse.
 
 It is designed for solution architects, functional consultants, business analysts, makers, product owners, UX designers and delivery teams to validate requirements, explore alternatives, gather feedback and communicate a proposed design before implementation.
@@ -20,7 +24,7 @@ It is designed for solution architects, functional consultants, business analyst
 
 ## Install
 
-In XrmToolBox, open **Tool Library**, search for **Dynamics 365 Mockup** and install it. The tool works without a connection; a connection is only needed to import tables.
+Power Platform ToolBox — search **Dynamics 365 Mockup** ([`@jyin191/d365-mockup`](https://www.npmjs.com/package/@jyin191/d365-mockup) on npm). XrmToolBox Tool Library listing is pending approval; the NuGet package is [`D365Mockup.XrmToolBox`](https://www.nuget.org/packages/D365Mockup.XrmToolBox). The tool works without a connection; a connection is only needed to import tables.
 
 Requires the Microsoft Edge WebView2 Runtime, which is preinstalled on Windows 10 and 11.
 
